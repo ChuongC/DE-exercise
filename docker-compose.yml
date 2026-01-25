@@ -1,0 +1,59 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:13
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=yVatwZC@
+      - POSTGRES_DB=data_engineering_exercise
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  airflow-init:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=postgresql+psycopg2://postgres:yVatwZC%40@postgres/data_engineering_exercise
+    # This command initializes the DB and creates the 'admin' user
+    command: >
+      bash -c "airflow db init && 
+      airflow users create --username admin --password admin --firstname admin --lastname admin --role Admin --email admin@example.com"
+
+  airflow-webserver:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./sales_analytics:/opt/airflow/sales_analytics
+      - ./sales_sample.csv:/opt/airflow/sales_sample.csv
+      - ./init-db:/docker-entrypoint-initdb.d
+    environment:
+      - AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=postgresql+psycopg2://postgres:yVatwZC%40@postgres/data_engineering_exercise
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+    ports:
+      - "8080:8080"
+    command: webserver
+
+  airflow-scheduler:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./sales_analytics:/opt/airflow/sales_analytics
+      - ./sales_sample.csv:/opt/airflow/sales_sample.csv
+      - ./init-db:/docker-entrypoint-initdb.d
+    environment:
+      - AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=postgresql+psycopg2://postgres:yVatwZC%40@postgres/data_engineering_exercise
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+    command: scheduler

@@ -1,0 +1,11 @@
+
+target/
+dbt_packages/
+logs/
+
+logs/
+airflow/logs/
+venv/
+venv_linux/
+__pycache__/
+*.log

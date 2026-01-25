@@ -1,0 +1,778 @@
+[2026-01-25T11:48:10.011+0700] {processor.py:186} INFO - Started process (PID=15482) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:48:10.014+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:48:10.020+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:48:10.019+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:48:10.102+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:48:10.056+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:48:10.104+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:48:10.169+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.185 seconds
+[2026-01-25T11:49:03.087+0700] {processor.py:186} INFO - Started process (PID=15620) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:03.093+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:49:03.099+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:49:03.098+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:03.146+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:49:03.135+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:49:03.148+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:03.193+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.121 seconds
+[2026-01-25T11:49:33.457+0700] {processor.py:186} INFO - Started process (PID=15736) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:33.458+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:49:33.463+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:49:33.462+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:33.496+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:49:33.489+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:49:33.499+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:49:33.535+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.093 seconds
+[2026-01-25T11:50:04.083+0700] {processor.py:186} INFO - Started process (PID=15854) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:04.086+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:50:04.092+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:50:04.091+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:04.127+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:50:04.118+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:50:04.128+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:04.169+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.103 seconds
+[2026-01-25T11:50:34.999+0700] {processor.py:186} INFO - Started process (PID=15974) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:35.003+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:50:35.014+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:50:35.012+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:35.069+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:50:35.057+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:50:35.072+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:50:35.126+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.156 seconds
+[2026-01-25T11:51:05.511+0700] {processor.py:186} INFO - Started process (PID=16092) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:05.514+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:51:05.522+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:51:05.518+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:05.567+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:51:05.557+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:51:05.569+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:05.632+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.136 seconds
+[2026-01-25T11:51:36.284+0700] {processor.py:186} INFO - Started process (PID=16214) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:36.288+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:51:36.292+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:51:36.291+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:36.329+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:51:36.320+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:51:36.330+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:51:36.368+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.101 seconds
+[2026-01-25T11:52:07.561+0700] {processor.py:186} INFO - Started process (PID=16333) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:07.565+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:52:07.572+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:52:07.570+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:07.625+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:52:07.613+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:52:07.629+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:07.705+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.171 seconds
+[2026-01-25T11:52:38.443+0700] {processor.py:186} INFO - Started process (PID=16454) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:38.447+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:52:38.452+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:52:38.451+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:38.491+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:52:38.484+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:52:38.494+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:52:38.541+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.113 seconds
+[2026-01-25T11:53:08.830+0700] {processor.py:186} INFO - Started process (PID=16571) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:08.833+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:53:08.842+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:53:08.840+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:08.910+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:53:08.895+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:53:08.914+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:08.959+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.156 seconds
+[2026-01-25T11:53:39.478+0700] {processor.py:186} INFO - Started process (PID=16692) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:39.481+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:53:39.490+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:53:39.487+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:39.539+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:53:39.528+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:53:39.542+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:53:39.587+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.127 seconds
+[2026-01-25T11:54:09.995+0700] {processor.py:186} INFO - Started process (PID=16824) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:09.997+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:54:10.002+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:54:10.000+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:10.037+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:54:10.030+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:54:10.038+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:10.085+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.105 seconds
+[2026-01-25T11:54:40.574+0700] {processor.py:186} INFO - Started process (PID=16944) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:40.576+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:54:40.582+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:54:40.580+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:40.615+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:54:40.607+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:54:40.616+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:54:40.664+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.108 seconds
+[2026-01-25T11:55:11.700+0700] {processor.py:186} INFO - Started process (PID=17063) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:11.703+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:55:11.709+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:55:11.708+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:11.757+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:55:11.748+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:55:11.760+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:11.808+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.135 seconds
+[2026-01-25T11:55:42.437+0700] {processor.py:186} INFO - Started process (PID=17183) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:42.439+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:55:42.444+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:55:42.443+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:42.471+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:55:42.466+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:55:42.473+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:55:42.506+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.086 seconds
+[2026-01-25T11:56:12.931+0700] {processor.py:186} INFO - Started process (PID=17303) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:12.933+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:56:12.936+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:56:12.935+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:12.965+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:56:12.959+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:56:12.966+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:13.006+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.088 seconds
+[2026-01-25T11:56:44.163+0700] {processor.py:186} INFO - Started process (PID=17426) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:44.165+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:56:44.169+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:56:44.168+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:44.206+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:56:44.198+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:56:44.208+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:56:44.248+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.099 seconds
+[2026-01-25T11:57:14.911+0700] {processor.py:186} INFO - Started process (PID=17545) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:14.914+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:57:14.921+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:57:14.919+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:14.963+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:57:14.953+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:57:14.964+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:15.010+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.121 seconds
+[2026-01-25T11:57:45.883+0700] {processor.py:186} INFO - Started process (PID=17665) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:45.886+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:57:45.890+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:57:45.889+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:45.927+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:57:45.919+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:57:45.928+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:57:45.966+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.099 seconds
+[2026-01-25T11:58:16.546+0700] {processor.py:186} INFO - Started process (PID=17783) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:16.548+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:58:16.553+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:58:16.551+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:16.596+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:58:16.584+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:58:16.599+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:16.651+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.123 seconds
+[2026-01-25T11:58:47.216+0700] {processor.py:186} INFO - Started process (PID=17905) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:47.219+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:58:47.224+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:58:47.223+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:47.265+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:58:47.256+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:58:47.267+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:58:47.308+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.111 seconds
+[2026-01-25T11:59:18.033+0700] {processor.py:186} INFO - Started process (PID=18022) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:18.035+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:59:18.041+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:59:18.039+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:18.076+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:59:18.069+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:59:18.078+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:18.120+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.106 seconds
+[2026-01-25T11:59:48.784+0700] {processor.py:186} INFO - Started process (PID=18144) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:48.788+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T11:59:48.795+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:59:48.793+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:48.831+0700] {logging_mixin.py:190} INFO - [2026-01-25T11:59:48.822+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T11:59:48.833+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T11:59:48.875+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.109 seconds
+[2026-01-25T12:00:19.118+0700] {processor.py:186} INFO - Started process (PID=18263) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:19.121+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:00:19.125+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:00:19.123+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:19.166+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:00:19.155+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T12:00:19.168+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:19.207+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.106 seconds
+[2026-01-25T12:00:49.957+0700] {processor.py:186} INFO - Started process (PID=18388) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:49.959+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:00:49.964+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:00:49.962+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:50.004+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:00:49.997+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T12:00:50.005+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:00:50.050+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.115 seconds
+[2026-01-25T12:01:20.730+0700] {processor.py:186} INFO - Started process (PID=18526) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:20.733+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:01:20.738+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:01:20.737+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:20.775+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:01:20.767+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T12:01:20.777+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:20.824+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.113 seconds
+[2026-01-25T12:01:51.382+0700] {processor.py:186} INFO - Started process (PID=18651) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:51.386+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:01:51.390+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:01:51.388+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:51.437+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:01:51.428+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 89
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt run --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T12:01:51.439+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:01:51.490+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.130 seconds
+[2026-01-25T12:02:18.726+0700] {processor.py:186} INFO - Started process (PID=18763) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:18.728+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:02:18.733+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:18.731+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:18.771+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:18.761+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 100
+    bash_command='cd /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/sales_analytics && dbt test --profiles-dir .'
+                 
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+[2026-01-25T12:02:18.773+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:18.816+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.106 seconds
+[2026-01-25T12:02:22.047+0700] {processor.py:186} INFO - Started process (PID=18773) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:22.049+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:02:22.055+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:22.053+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:22.119+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:22.100+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:02:22.122+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:22.165+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.138 seconds
+[2026-01-25T12:02:23.189+0700] {processor.py:186} INFO - Started process (PID=18785) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:23.191+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:02:23.196+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:23.194+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:23.255+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:23.236+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:02:23.259+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:23.300+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.131 seconds
+[2026-01-25T12:02:54.337+0700] {processor.py:186} INFO - Started process (PID=18904) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:54.340+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:02:54.346+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:54.344+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:54.410+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:02:54.391+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:02:54.413+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:02:54.454+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.134 seconds
+[2026-01-25T12:03:25.480+0700] {processor.py:186} INFO - Started process (PID=19022) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:03:25.487+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:03:25.512+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:03:25.509+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:03:25.572+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:03:25.551+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:03:25.578+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:03:25.674+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.240 seconds
+[2026-01-25T12:06:11.331+0700] {processor.py:186} INFO - Started process (PID=19109) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:11.335+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:06:11.343+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:06:11.342+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:11.438+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:06:11.397+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:06:11.442+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:11.514+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.204 seconds
+[2026-01-25T12:06:42.277+0700] {processor.py:186} INFO - Started process (PID=19245) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:42.279+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:06:42.286+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:06:42.285+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:42.325+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:06:42.311+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:06:42.330+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:06:42.377+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.114 seconds
+[2026-01-25T12:07:12.994+0700] {processor.py:186} INFO - Started process (PID=19373) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:12.998+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:07:13.006+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:07:13.004+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:13.054+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:07:13.036+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:07:13.058+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:13.109+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.149 seconds
+[2026-01-25T12:07:43.716+0700] {processor.py:186} INFO - Started process (PID=19496) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:43.720+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:07:43.728+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:07:43.726+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:43.787+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:07:43.766+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:07:43.794+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:07:43.859+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.172 seconds
+[2026-01-25T12:08:14.327+0700] {processor.py:186} INFO - Started process (PID=19614) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:08:14.331+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T12:08:14.336+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:08:14.334+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:08:14.390+0700] {logging_mixin.py:190} INFO - [2026-01-25T12:08:14.372+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T12:08:14.395+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T12:08:14.445+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.142 seconds
+[2026-01-25T13:35:11.861+0700] {processor.py:186} INFO - Started process (PID=20541) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:11.864+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T13:35:11.873+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:35:11.871+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:11.920+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:35:11.903+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T13:35:11.925+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:11.972+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.128 seconds
+[2026-01-25T13:35:42.436+0700] {processor.py:186} INFO - Started process (PID=20663) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:42.440+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T13:35:42.448+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:35:42.446+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:42.483+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:35:42.472+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T13:35:42.486+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:35:42.546+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.136 seconds
+[2026-01-25T13:36:13.037+0700] {processor.py:186} INFO - Started process (PID=20781) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:36:13.039+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T13:36:13.043+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:36:13.042+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:36:13.072+0700] {logging_mixin.py:190} INFO - [2026-01-25T13:36:13.062+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T13:36:13.074+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T13:36:13.108+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.087 seconds
+[2026-01-25T14:20:42.162+0700] {processor.py:186} INFO - Started process (PID=21595) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:20:42.164+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:20:42.168+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:20:42.167+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:20:42.203+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:20:42.189+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:20:42.206+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:20:42.249+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.103 seconds
+[2026-01-25T14:21:12.661+0700] {processor.py:186} INFO - Started process (PID=21725) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:12.663+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:21:12.666+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:21:12.665+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:12.691+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:21:12.680+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:21:12.694+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:12.722+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.071 seconds
+[2026-01-25T14:21:44.289+0700] {processor.py:186} INFO - Started process (PID=21843) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:44.292+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:21:44.295+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:21:44.294+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:44.328+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:21:44.313+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:21:44.331+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:21:44.371+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.096 seconds
+[2026-01-25T14:22:15.125+0700] {processor.py:186} INFO - Started process (PID=21960) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:15.127+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:22:15.134+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:22:15.132+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:15.176+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:22:15.163+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:22:15.180+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:15.211+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.107 seconds
+[2026-01-25T14:22:46.049+0700] {processor.py:186} INFO - Started process (PID=22080) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:46.052+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:22:46.057+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:22:46.055+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:46.095+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:22:46.080+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:22:46.098+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:22:46.132+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.101 seconds
+[2026-01-25T14:23:16.572+0700] {processor.py:186} INFO - Started process (PID=22198) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:23:16.574+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:23:16.578+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:23:16.576+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:23:16.607+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:23:16.597+0700] {dagbag.py:387} ERROR - Failed to import: /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+Traceback (most recent call last):
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/venv_linux/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py", line 5, in <module>
+    from airflow.providers.postgres.operators.postgres import PostgresOperator
+ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+[2026-01-25T14:23:16.610+0700] {processor.py:927} WARNING - No viable dags retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:23:16.642+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.081 seconds
+[2026-01-25T14:27:22.725+0700] {processor.py:186} INFO - Started process (PID=22302) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:22.729+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:27:22.737+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:22.734+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:23.002+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:24.685+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.683+0700] {override.py:1930} INFO - Created Permission View: can read on DAG:sales_data_pipeline
+[2026-01-25T14:27:24.706+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.704+0700] {override.py:1930} INFO - Created Permission View: can delete on DAG:sales_data_pipeline
+[2026-01-25T14:27:24.725+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.723+0700] {override.py:1930} INFO - Created Permission View: can edit on DAG:sales_data_pipeline
+[2026-01-25T14:27:24.742+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.740+0700] {override.py:1930} INFO - Created Permission View: can create on DAG Run:sales_data_pipeline
+[2026-01-25T14:27:24.758+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.756+0700] {override.py:1930} INFO - Created Permission View: can read on DAG Run:sales_data_pipeline
+[2026-01-25T14:27:24.775+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.774+0700] {override.py:1930} INFO - Created Permission View: can delete on DAG Run:sales_data_pipeline
+[2026-01-25T14:27:24.792+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.791+0700] {override.py:1930} INFO - Created Permission View: menu access on DAG Run:sales_data_pipeline
+[2026-01-25T14:27:24.795+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.794+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:27:24.813+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.812+0700] {dag.py:3262} INFO - Creating ORM DAG for sales_data_pipeline
+[2026-01-25T14:27:24.832+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:24.830+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-24 00:00:00+00:00, run_after=2026-01-25 00:00:00+00:00
+[2026-01-25T14:27:24.869+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 2.163 seconds
+[2026-01-25T14:27:56.793+0700] {processor.py:186} INFO - Started process (PID=22451) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:56.803+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:27:56.809+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:56.806+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:57.006+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:27:57.059+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:57.058+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:27:57.127+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:27:57.123+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-24 00:00:00+00:00, run_after=2026-01-25 00:00:00+00:00
+[2026-01-25T14:27:57.195+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.427 seconds
+[2026-01-25T14:28:28.170+0700] {processor.py:186} INFO - Started process (PID=22576) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:28.172+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:28:28.176+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:28.175+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:28.302+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:28.341+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:28.340+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:28:28.368+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:28.367+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-25 00:00:00+00:00, run_after=2026-01-26 00:00:00+00:00
+[2026-01-25T14:28:28.396+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.240 seconds
+[2026-01-25T14:28:58.623+0700] {processor.py:186} INFO - Started process (PID=22722) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:58.627+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:28:58.634+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:58.632+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:58.778+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:28:58.823+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:58.821+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:28:58.860+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:28:58.858+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-25 00:00:00+00:00, run_after=2026-01-26 00:00:00+00:00
+[2026-01-25T14:28:58.893+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.292 seconds
+[2026-01-25T14:29:29.141+0700] {processor.py:186} INFO - Started process (PID=22865) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:29:29.145+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:29:29.150+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:29:29.149+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:29:29.265+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:29:29.304+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:29:29.303+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:29:29.337+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:29:29.336+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-25 00:00:00+00:00, run_after=2026-01-26 00:00:00+00:00
+[2026-01-25T14:29:29.364+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.239 seconds
+[2026-01-25T14:30:00.467+0700] {processor.py:186} INFO - Started process (PID=23008) to work on /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:30:00.471+0700] {processor.py:914} INFO - Processing file /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py for tasks to queue
+[2026-01-25T14:30:00.477+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:30:00.476+0700] {dagbag.py:588} INFO - Filling up the DagBag from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:30:00.644+0700] {processor.py:925} INFO - DAG(s) 'sales_data_pipeline' retrieved from /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py
+[2026-01-25T14:30:00.727+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:30:00.725+0700] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-01-25T14:30:00.810+0700] {logging_mixin.py:190} INFO - [2026-01-25T14:30:00.809+0700] {dag.py:4180} INFO - Setting next_dagrun for sales_data_pipeline to 2026-01-25 00:00:00+00:00, run_after=2026-01-26 00:00:00+00:00
+[2026-01-25T14:30:00.864+0700] {processor.py:208} INFO - Processing /mnt/d/Workspace/PTNGlobal_Training/Data-Engineering/data-engineering-exercise/airflow/dags/sales_pipeline.py took 0.417 seconds
