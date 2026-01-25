@@ -1,3 +1,3 @@
 # DE-exercise
 
-I am running with Ubuntun (Windows sub-os)
+I am running with Ubuntu (Windows sub-os)
